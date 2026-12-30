@@ -2,6 +2,9 @@
 
 Khung cấu trúc rỗng chưa có giao diện hay logic, xây dựng theo tài liệu hướng dẫn sử dụng FoodWise để phân chia đầu việc cho các thành viên.
 
+- **Tài liệu đặc tả màn hình & chức năng chi tiết (`.md`)**: [FOODWISE_SPEC.md](./FOODWISE_SPEC.md)
+- **Tài liệu PDF gốc**: `public/assets/aistudio/Hu_o__ng_da__n_su___du_ng_FoodWise_Website_76fce985.pdf`
+
 ## Cấu trúc thư mục
 
 ```text
