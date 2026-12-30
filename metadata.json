@@ -1,0 +1,6 @@
+{
+  "name": "FoodWise",
+  "description": "Khung cấu trúc ứng dụng quản lý thực phẩm trong tủ lạnh, lên thực đơn tuần, danh sách đi chợ và báo cáo sử dụng đồ ăn cho gia đình.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
